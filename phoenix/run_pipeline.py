@@ -357,6 +357,7 @@ def main():
         + all_probs[:, IDX_REPLY] * 0.5
         + all_probs[:, IDX_RT] * 0.3
         + all_probs[:, IDX_DWELL] * 0.2
+        + all_probs[:, IDX_VQV] * 0.2
     )
     ranked = np.argsort(-weighted)
 

@@ -42,7 +42,7 @@ where
     /// Returns candidates with this scorer's fields populated.
     ///
     /// IMPORTANT: The returned vector must have the same candidates in the same order as the input.
-    /// Dropping candidates in a hydrator is not allowed - use a filter stage instead.
+    /// Dropping candidates in a scorer is not allowed - use a filter stage instead.
     async fn score(&self, query: &Q, candidates: &[C]) -> Vec<Result<C, String>>;
 
     /// Update a single candidate with the scored fields.

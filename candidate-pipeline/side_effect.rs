@@ -4,7 +4,7 @@ use std::any::type_name_of_val;
 use std::sync::Arc;
 use tonic::async_trait;
 
-// A side-effect is an action run that doesn't affect the pipeline result from being returned
+// A side-effect is an action that runs without affecting the pipeline result being returned
 
 #[derive(Clone)]
 pub struct SideEffectInput<Q, C> {
